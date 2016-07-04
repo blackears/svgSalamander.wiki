@@ -1,8 +1,8 @@
 <h2>Using SVG Salamander</h2>
 
-<p>SVG Salamander is 100% pure Java, so using it in your application should not be any different than using any other JAR.</p>
+<p>SVG Salamander uses Java2D for all rendering, so it should integrate nicely with Swing projects.</p>
 
-<p>Take a look at the com.kitfox.svg.app.SVGPlayer and com.kitfox.svg.app.SVGViewer files for some straight forward ways to use Salamander.</p>
+<p>The included com.kitfox.svg.app.SVGPlayer and com.kitfox.svg.app.SVGViewer classes implement a simple movie player and viewer for SVG content and examining the code is a great starting point for understanding the technical underpinnings of SVG Salamander.</p>
 
 <p>The basic process is:</p>
 
